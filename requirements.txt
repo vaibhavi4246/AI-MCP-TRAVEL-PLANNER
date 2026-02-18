@@ -1,0 +1,14 @@
+streamlit
+agno>=2.2.10
+openai
+groq
+google-generativeai
+icalendar
+google-search-results
+plotly
+folium
+streamlit-folium
+reportlab
+Pillow
+requests
+geopy

@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Streamlit
+.streamlit/
+
+# Database (user data)
+trip_history.db
+*.db
+
+# Generated files
+*.pdf
+*.ics
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Environment variables
+.env
